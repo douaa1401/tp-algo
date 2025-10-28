@@ -1,0 +1,7 @@
+digraph {
+	node [color=lightblue fontcolor=black shape=circle style=filled]
+	50 -> 30
+	30 -> 40
+	50 -> 80
+	80 -> 60
+}

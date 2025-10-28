@@ -1,0 +1,8 @@
+digraph G {
+	A [label="Sommet A"]
+	B [label="Sommet B"]
+	C [label="Sommet C"]
+	A -> B
+	A -> C
+	B -> C
+}
